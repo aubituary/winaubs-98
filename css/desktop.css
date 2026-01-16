@@ -1,0 +1,27 @@
+body {
+    font-family: 'Pixelated MS Sans Serif', monospace;
+    background-color: #fff0f5; 
+    color: #333; 
+}
+/* body {
+    font-family: 'VT323', monospace;
+    font-size: large;
+    background-color: #fff0f5; 
+    color: #333; 
+} */
+/* h1, h2 { 
+    font-family: 'Jersey 10', monospace; 
+    color: #ff69b4; 
+} */
+/* p {
+    font-family: 'VT323', monospace; 
+    color: #ff69b4;
+} */
+
+
+/* .card:hover { transform: scale(1.05); transition: 0.3s; } */
+/* .btn-custom {
+    background-color: #ff69b4;
+    color: white;
+}
+.btn-custom:hover { background-color: #ff85c1; } */

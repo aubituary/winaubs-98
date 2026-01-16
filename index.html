@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Aubrey OS 98 – Pink Edition</title>
+  <!-- Windows 98 base styles -->
+  <link rel="stylesheet" href="https://unpkg.com/98.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=VT323&display=swap" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/desktop.css">
+  <link rel="stylesheet" href="css/vaporwave.css">
+  <link rel="stylesheet" href="css/windows.css">
+  <link rel="stylesheet" href="css/icons.css">
+</head>
+
+<body>
+
+  <div class="desktop">
+
+    <!-- ICONS -->
+
+    <div class="icon" onclick="openWindow('aboutWin', 'windows/about.html')">
+      <img src="assets/icons/pinkcons/this_computer.png" />
+      <p>My Computer</p>
+    </div>
+
+    <div class="icon" onclick="openWindow('projectsWin', 'windows/projects.html')">
+      <img src="assets/icons/pinkcons/briefcase.png" />
+      <p>Projects</p>
+    </div>
+
+    <div class="icon" onclick="openWindow('contactWin', 'windows/contact.html')">
+      <img src="assets/icons/pinkcons2/help 1.png" />      
+      <p>Contact.exe</p>
+    </div>
+
+    <div class="icon" onclick="openMeowlitaire()">
+      <img src="assets/icons/pinkcons/games.png" />
+      <p>Meowlitaire</p>
+    </div>
+
+    <!-- WINDOWS -->
+    <div id="windows-container"></div>
+
+  </div>
+
+  <div id="reset-modal-container" style="display:none;"></div>
+
+  <!-- Your JS -->
+  <script src="src/windows.js"></script>
+  <!-- <script src="apps/meowlitaire/meowlitaire.js"></script> -->
+
+</body>
+
+</html>

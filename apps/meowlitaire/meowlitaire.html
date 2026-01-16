@@ -1,0 +1,50 @@
+<!-- <div id="meowlitaireWin" class="window vapor" style="width: 700px; position: absolute; visibility: hidden;"> -->
+<div id="meowlitaireWin" class="window vapor" style="width: 700px; position: absolute; top: 50px; left: 50px;">
+  <div class="title-bar">
+    <div class="title-bar-text">Meowlitaire - Spider Mode</div>
+    <div class="title-bar-controls">
+      <button aria-label="Minimize"></button>
+      <button aria-label="Maximize"></button>
+      <button aria-label="Close" onclick="closeWindow('meowlitaireWin')"></button>
+    </div>
+  </div>
+
+  <div class="window-body">
+
+    <div class="menu-bar">
+      <div class="menu-item" onclick="resetGame()"><u>G</u>ame</div>
+      <div class="menu-item" onclick="showAboutMeow()"><u>H</u>elp</div>
+    </div>
+
+
+
+
+    <div class="meow-board">
+
+      <div class="meow-top-bar">
+        <div class="spacer" style="flex-grow: 1;"></div>
+
+        <div id="completed-container">
+        </div>
+      </div>
+
+      <div id="meow-tableau" class="meow-tableau">
+      </div>
+
+      <div id="stock-container" onclick="dealNewRow()">
+        <div class="cat-card down" style="position:relative; top:0; left:0;"></div>
+      </div>
+
+    </div>
+
+    <div class="status-bar">
+      <p class="status-bar-field">Status: Sorting Kittens 🐈</p>
+      <p class="status-bar-field">Score: <span id="score-text">0</span></p>
+    </div>
+  </div>
+
+
+</div>
+
+<link rel="stylesheet" href="apps/meowlitaire/meowlitaire.css">
+<script src="apps/meowlitaire/meowlitaire.js"></script>

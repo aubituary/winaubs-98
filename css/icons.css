@@ -1,0 +1,32 @@
+.icon {
+  width: 80px;
+  text-align: center;
+  cursor: pointer;
+  color: white;
+  user-select: none;
+}
+
+/* filter: drop-shadow(0 0 8px hotpink); */
+/* .icon img {
+  width: 64px;
+  height: 64px;
+} */
+
+.icon img {
+  width: 64px;       /* your standard icon width */
+  height: 64px;      /* your standard icon height */
+  object-fit: contain; /* keeps the icon inside box without stretching */
+  display: block;
+  margin: 0 auto;    /* centers smaller icons in the 64x64 box */
+}
+
+.desktop .icon img[src*="pinkcons2"] {
+    width: 90px;
+    height: 90px;
+    object-fit: fill;
+}
+
+
+.icon:hover {
+  transform: scale(1.05);
+}

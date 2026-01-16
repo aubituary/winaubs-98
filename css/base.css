@@ -1,0 +1,36 @@
+/* body {
+  background: linear-gradient(135deg, #ff9ad5, #b388ff);
+  font-family: "MS Sans Serif", Arial, sans-serif;
+} */
+
+
+body {
+  background: linear-gradient(135deg, #30292d, #30292d);
+}
+
+.desktop {
+  width: 100vw;
+  height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.window.vapor {
+  position: absolute;
+  top: 120px;
+  left: 120px;
+  /* box-shadow: 0 0 20px rgba(255, 105, 180, 0.6); */
+}
+
+
+.window {
+  position: absolute;
+}
+
+/* .title-bar {
+  cursor: move;
+} */
+ /* changes cursor to move :3 */

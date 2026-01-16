@@ -1,0 +1,164 @@
+#meowlitaireWin .window-body {
+    padding: 0 !important; /* Removes the 8px gap above the menu bar */
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.meow-board {
+    background-color: #ff71ce; 
+    background-image: radial-gradient(#b967ff 1px, transparent 1px);
+    background-size: 20px 20px;
+    padding: 15px;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 15px; /* Reduced top padding (10px) */
+    margin: 0; 
+    position: relative;
+    min-height: 600px;
+    /* Remove 'gap' so it doesn't push columns down */
+    gap: 0;
+
+    /* Adjust top padding to 5px if you want it even higher */
+    /* padding: 10px 15px; 
+    flex-grow: 1; */
+}
+
+/* --- Top Bar --- */
+.meow-top-bar {
+    /* display: flex;
+    height: 90px;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px; */
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    height: 85px; /* Match card height */
+    width: auto;
+    padding: 0;
+    z-index: 100; /* Ensure it sits above long columns */
+}
+
+/* --- Stock Pile (Bottom Right) --- */
+#stock-container {
+    width: 60px;
+    height: 85px;
+    position: absolute; /* Pin it! */
+    bottom: 20px;       /* 20px from bottom */
+    right: 20px;        /* 20px from right */
+    cursor: pointer;
+    transition: transform 0.1s;
+    z-index: 100;       /* Ensure it floats above long columns if they overlap */
+}
+
+#stock-container:active {
+    transform: translateY(2px);
+}
+
+/* Begone, number thingy! */
+.stock-count {
+    display: none; 
+}
+
+/* --- Completed Stacks --- */
+#completed-container {
+    display: flex;
+    gap: -30px; 
+}
+
+/* --- Tableau Columns --- */
+.meow-tableau {
+    display: flex;
+    justify-content: center;
+    gap: 6px; 
+    height: 100%;
+    margin-top: 2px; /* Just a tiny gap from the title bar */
+    align-items: flex-start;
+}
+
+
+.tableau-col {
+    width: 55px;
+    position: relative; 
+    min-height: 400px;
+    /* border: 2px dashed rgba(255, 255, 255, 0.3);
+    border-radius: 4px; */
+}
+
+/* --- Card Styles --- */
+.cat-card {
+    width: 55px;
+    height: 80px;
+    position: absolute;
+    border: 1px solid #000;
+    box-sizing: border-box;
+    font-family: 'MS Sans Serif', 'Arial', sans-serif;
+    user-select: none;
+}
+
+.cat-card.up {
+    background: #fff;
+    color: #000;
+    box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #dfdfdf, 
+                inset -2px -2px #808080, inset 2px 2px #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 2px;
+}
+
+.cat-card.down {
+    background: #000080;
+    background-image: repeating-linear-gradient(45deg, #ff71ce 0, #ff71ce 2px, #b967ff 2px, #b967ff 10px);
+    box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #dfdfdf, 
+                inset -2px -2px #808080, inset 2px 2px #fff;
+}
+
+.card-rank { font-size: 11px; font-weight: bold; }
+.card-suit { font-size: 20px; text-align: center; margin-top: 5px; }
+
+/* Ghost Dragging */
+.drag-ghost {
+    position: absolute;
+    top: -1000px; left: -1000px;
+    width: 55px;
+    pointer-events: none; 
+    z-index: 99999;
+}
+.drag-ghost .cat-card { opacity: 1 !important; box-shadow: none; }
+
+
+/* The Gray Menu Strip */
+.menu-bar {
+    background: #c0c0c0;
+    display: flex;
+    padding: 1px 2px;
+    border-bottom: 1px solid #fff; /* Bevel highlight */
+    box-shadow: 0 1px 0 #808080;   /* Bevel shadow */
+    flex-shrink: 0; /* Don't shrink if window gets small */
+    height: auto; 
+    /* height: 18px; */
+    min-height: 18px;
+}
+
+/* The Menu Items (Game, Help) */
+.menu-item {
+    /* padding: 2px 6px; */
+    padding: 0px 6px;
+    cursor: default;
+    font-family: 'MS Sans Serif', 'Arial', sans-serif;
+    font-size: 11px;
+    color: #000;
+    /* This centers the text vertically without adding extra 'space' */
+    line-height: 18px;
+    margin: 0;
+}
+
+/* Hover effect: Blue background, White text */
+.menu-item:hover {
+    background-color: #000080;
+    color: #fff;
+}
+
+

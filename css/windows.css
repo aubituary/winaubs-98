@@ -1,0 +1,21 @@
+/* .window {
+  box-shadow: 0 0 20px rgba(255, 79, 216, 0.6);
+} */
+
+.title-bar {
+  background: linear-gradient(
+    to right,
+    var(--hot-pink),
+    var(--purple)
+  );
+  color: white;
+}
+
+.title-bar-controls button {
+  background-color: var(--pink);
+}
+
+/* .window-body {
+  font-family: 'VT323', monospace;
+  font-size: 18px;
+} */
